@@ -1,0 +1,82 @@
+body{
+  font-family: sans-serif;
+}
+*{
+  margin: 0;
+  padding: 0;
+}
+img{
+  max-width: 100%;
+}
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 50px;
+}
+button{
+    all: unset;
+    padding: 6px 14px;
+    background: #f70d6e;
+    color: white;
+    font-weight: 500;
+    height: 22px;
+    border-radius: 5px;
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 70px;
+    align-items: center;
+}
+nav ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+
+}
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.hero h1{
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 51px;
+    max-width: 318px;
+}
+.hero p{
+    font-size: 16px;
+    font-weight: 400;
+    max-width: 400px;
+    line-height: 20px;
+}
+.hero-btn{
+  display: flex;
+  gap: 20px;
+}
+.secondary-btn{
+  background: transparent;
+  color: gray;
+  border: 1px solid gray;
+}
+.shopping{
+  font-size: 14px;
+}
+.brand-icons{
+  display: flex;
+  gap: 18px;
+  max-width: 20px;
+
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    flex: 1;
+}
+.hero-image{
+  flex: 1;
+}
